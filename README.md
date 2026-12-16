@@ -12,7 +12,7 @@ I am a Business Analytics and Information Management student at Purdue Universit
 
 | Degree | Institution | Year |
 |--------|-------------|------|
-| B.S. Business Analytics and Information Management | Purdue University | In progress |
+| B.S. Business Analytics and Information Management | Purdue University | 2028 |
 
 ## Skills / Tech Stack
 
