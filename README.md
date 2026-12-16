@@ -6,7 +6,7 @@
 
 ## About Me
 
-I am a Business Analytics and Information Management student at Purdue University. I work with Python, R, SQL, and Power BI to analyze large datasets, including six-figure row-count data from my coursework. I have worked on a computer vision client project with YOLO models, run A/B tests on a startup product, and automate personal workflows with AI tools. I enjoy turning messy data into decisions that people can act on.
+I am a Business Analytics and Information Management student at Purdue University. I work with Python, R, SQL, and Power BI to analyze large datasets, including six-figure row-count data from my coursework. I enjoy turning messy data into decisions that people can act on, and I am currently researching what drives tournament success in Pokémon VGC.
 
 ## Education
 
@@ -20,18 +20,12 @@ Python, R, SQL, Power BI, Git, Jupyter Notebooks, Streamlit, Excel (pivot tables
 
 ## Projects
 
-### Fruition Technologies: Computer Vision
-Client project using the YOLO11 nano model for computer vision, continuing into the current semester.
-**Skills:** Python · YOLO · Computer Vision
+### Pokémon VGC Win Odds
 
-### Rerack and Smartshelf: Startup Projects
-Ongoing side projects where I run A/B tests and manage code with Git.
-**Skills:** Git · A/B Testing
+Individual analytics project on what drives tournament success and win odds in Pokémon VGC under the current regulation.
 
-### Lean Improvement Advisor: Dify Agent
-Team case project building an AI agent in Dify that gives lean improvement advice.
-**Skills:** Dify · AI Agents
+**Course:** QM 389 Generative AI for Business Analytics
 
 ## Contact
 
-- LinkedIn: [linkedin.com/in/krishnagangaraju](https://linkedin.com/in/krishnagangaraju)
+LinkedIn: [linkedin.com/in/krishnagangaraju](https://linkedin.com/in/krishnagangaraju)
