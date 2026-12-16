@@ -26,6 +26,12 @@ Individual analytics project on what drives tournament success and win odds in P
 
 **Course:** QM 389 Generative AI for Business Analytics
 
+### Lean Improvement Advisor
+
+Team case project building an AI agent in Dify that gives lean improvement advice.
+
+**Skills:** Dify · AI Agents
+
 ## Contact
 
 LinkedIn: [linkedin.com/in/krishnagangaraju](https://linkedin.com/in/krishnagangaraju)
