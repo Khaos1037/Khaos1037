@@ -6,7 +6,7 @@
 
 ## About Me
 
-I am a Business Analytics and Information Management student at Purdue University. I work with Python, R, SQL, and Power BI to analyze large datasets, including six-figure row-count data from my coursework. I enjoy turning messy data into decisions that people can act on, and I am currently researching what drives tournament success in Pokémon VGC.
+I am a Business Analytics and Information Management student at Purdue University. I work with Python, R, SQL, and Power BI to analyze large datasets, including six-figure row-count data from my coursework. I like to make things easier to do by building things, and I am currently researching what drives tournament success in Pokémon VGC.
 
 ## Education
 
